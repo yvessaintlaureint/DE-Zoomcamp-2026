@@ -1,2 +1,4 @@
 # DE-Zoomcamp-2026
-This repository dedidated for my participation in Data Engineer Zoomcamp 2026 by Alexey Grigorev et. al.
+<img width="1397" height="500" alt="image" src="https://github.com/user-attachments/assets/5183ac27-56a3-40d0-adbc-effb2b60cda4" />
+
+Will be updated.
